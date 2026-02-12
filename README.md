@@ -2,30 +2,91 @@
 
 ## Cruizon - Premium Car Rentals | Fast, Easy, Affordable
 
-The AI-powered chat assistant for the Car Rental System (CRS), built with React, TypeScript, and Vite.
+Cruizon — The AI-powered conversational assistant for Cruizo's premium car rental platform. Built with React and TypeScript, this repository contains the complete frontend interface for the intelligent chatbot that handles customer bookings and inquiries through natural language interactions.
 
-## Prerequisites
+## Overview
+
+Cruizon is the AI assistant interface for the Cruizo Car Rental System (CRS), designed to deliver an intuitive conversational booking experience. It provides customers with a chat-based interface powered by LangGraph AI agents to make car rentals faster, easier, and more accessible through natural language.
+
+1. **Modern React Architecture**: Built with React 19, TypeScript, and Vite for optimal performance
+2. **Conversational AI Interface**: Natural language booking through intelligent chat interactions
+3. **Real-Time Streaming**: Live message streaming with thinking steps visualization
+4. **Session Management**: Persistent conversation history and context maintenance
+5. **Type-Safe Development**: Full TypeScript coverage for robust code quality
+6. **State Management**: Redux Toolkit with RTK Query for efficient data handling
+7. **Interactive Modals**: Rich date pickers, maps, and trip detail components
+8. **Responsive Design**: Mobile-first approach with Tailwind CSS
+
+## Technical Overview
+
+Cruizon Frontend is a single-page application (SPA) focused on providing an intelligent conversational interface for car rentals. The application serves as the chat client that communicates with the Cruizo backend's LangGraph AI agent to handle bookings, inquiries, and customer assistance through natural language.
+
+**Key Technologies:**
+
+- **React 19**: Modern component-based UI framework with concurrent features
+- **TypeScript**: Type-safe development for enhanced code quality
+- **Vite**: Lightning-fast build tool and dev server
+- **Tailwind CSS**: Utility-first CSS framework for rapid UI development
+- **Redux Toolkit**: Simplified state management with RTK Query for data fetching
+- **React Router DOM**: Declarative routing for navigation
+- **Axios**: Promise-based HTTP client with interceptors
+
+**Core Features:**
+
+- AI-powered conversational interface for bookings and inquiries
+- Real-time message streaming with AI thinking steps visualization
+- Multi-turn conversation support with session persistence
+- Interactive components for trip planning (date/time, location maps)
+- Document viewing for booking confirmations and receipts
+- Toast notifications for user feedback and alerts
+- Error boundaries for graceful error handling
+- Secure authentication and user session management
+
+**Architecture:**
+
+Cruizon Frontend follows a feature-based architecture pattern with clear separation of concerns across multiple layers:
+
+- **Component Layer**: Reusable UI components organized by feature (chat, booking) and common elements
+- **Feature Layer**: Chat-focused modules with conversation state and streaming logic
+- **Service Layer**: Business logic abstracting chat API calls and message handling
+- **Store Layer**: Redux Toolkit store with RTK Query API slices for server state
+- **Context Layer**: React contexts for authentication, dialogs, and notifications
+- **Utilities Layer**: Helper functions, formatters, validators, and storage utilities
+- **Type System**: Comprehensive TypeScript definitions for type safety across the application
+- **AI Integration**: Seamless connection to backend LangGraph agent with streaming support
+
+## Getting Started
+
+### Prerequisites
 
 - Node.js 18+
 - npm 9+ or yarn 1.22+
-- Backend API running on `http://localhost:8000`
+- Cruizo Backend API running on `http://localhost:8000` with LangGraph assistant configured
 
-## Installation
+### Installation
 
-### 1. Clone Repository
+#### 1. Clone Repository
 
 ```bash
 git clone <repository-url>
 cd cruizo_assistant_frontend
 ```
 
-### 2. Install Dependencies
+#### 2. Install Dependencies
+
+**Using npm:**
 
 ```bash
 npm install
 ```
 
-## Environment Variables
+**Using yarn:**
+
+```bash
+yarn install
+```
+
+### Environment Variables
 
 Create a `.env` file in the root directory (optional):
 
@@ -36,17 +97,24 @@ VITE_API_BASE_URL=http://localhost:8000
 
 > **Note:** The development server proxies `/api` requests to `http://localhost:8000` by default, so environment variables are optional for local development.
 
-## Run Project
+### Run Project
 
-### Development Mode
+**Development Mode:**
 
 ```bash
+# Using npm
 npm run dev
+
+# Using yarn
+yarn dev
 ```
 
-The application will be available at: http://localhost:5173
+The application will be available at:
 
-### Production Build
+- Cruizon AI Assistant: http://localhost:5173
+- API Proxy: http://localhost:5173/api → http://localhost:8000
+
+**Production Build:**
 
 ```bash
 # Build for production
@@ -56,7 +124,7 @@ npm run build
 npm run preview
 ```
 
-### Linting
+**Linting:**
 
 ```bash
 npm run lint
@@ -167,11 +235,11 @@ cruizo_assistant_frontend/
 
 ## Tech Stack
 
-- **Framework:** React 19
-- **Language:** TypeScript
-- **Build Tool:** Vite
-- **Styling:** Tailwind CSS
-- **State Management:** Redux Toolkit (RTK Query)
-- **Routing:** React Router DOM
-- **HTTP Client:** Axios
-- **Linting:** ESLint
+- **Framework:** React 19 - Modern UI with concurrent features for smooth streaming
+- **Language:** TypeScript - Type-safe development
+- **Build Tool:** Vite - Fast development and optimized builds
+- **Styling:** Tailwind CSS - Utility-first responsive design
+- **State Management:** Redux Toolkit (RTK Query) - Efficient chat state and API management
+- **Routing:** React Router DOM - Client-side navigation
+- **HTTP Client:** Axios - API communication with interceptors
+- **Linting:** ESLint - Code quality and consistency

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <rect width="400" height="250" fill="#f1f5f9"/>
+  <g transform="translate(125, 75)">
+    <path d="M20 80h110v30H20z" fill="#cbd5e1"/>
+    <path d="M35 45h80l20 35H15l20-35z" fill="#94a3b8"/>
+    <circle cx="45" cy="110" r="18" fill="#334155"/>
+    <circle cx="105" cy="110" r="18" fill="#334155"/>
+    <circle cx="45" cy="110" r="8" fill="#f1f5f9"/>
+    <circle cx="105" cy="110" r="8" fill="#f1f5f9"/>
+    <rect x="30" y="55" width="20" height="15" rx="2" fill="#cbd5e1"/>
+    <rect x="100" y="55" width="20" height="15" rx="2" fill="#cbd5e1"/>
+  </g>
+  <text x="200" y="190" font-family="sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">No Image Available</text>
+</svg>
